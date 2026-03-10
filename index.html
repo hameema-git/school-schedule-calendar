@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Year Ending Schedule</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+S H Public School📅 Year Ending Schedule (Std 1-9 & 11)
+</header>
+
+<div class="container">
+
+<div class="controls">
+
+<button onclick="changeMonth(-1)">◀</button>
+
+<select id="monthSelect" onchange="buildCalendar()">
+<option value="2">February</option>
+<option value="3" selected>March</option>
+<option value="4">April</option>
+</select>
+
+<button onclick="changeMonth(1)">▶</button>
+
+<select id="classSelect" onchange="buildCalendar()">
+<option value="std1">Std 1</option>
+<option value="std2">Std 2</option>
+<option value="std3">Std 3</option>
+<option value="std4">Std 4</option>
+<option value="std5">Std 5</option>
+<option value="std6">Std 6</option>
+<option value="std7">Std 7</option>
+<option value="std8">Std 8</option>
+<option value="std9">Std 9</option>
+<option value="std11">Std 11</option>
+</select>
+
+</div>
+
+<div class="legend">
+
+<div><span class="box holiday"></span> Holiday</div>
+<div><span class="box fullWorking"></span> Full Working Day</div>
+<div><span class="box halfDay"></span> Half Day</div>
+<div><span class="box exam"></span> Exam</div>
+<div><span class="box openHouse"></span> Open House</div>
+<div><span class="box vacation"></span> Vacation Start</div>
+<div><span class="box board"></span> Board Exam</div>
+
+</div>
+
+<div class="calendar" id="calendar"></div>
+
+</div>
+
+<div class="modal" id="popup">
+
+<div class="modalBox">
+
+<h3 id="pdate"></h3>
+
+<p><b>Schedule:</b> <span id="pschedule"></span></p>
+<p><b>Subject:</b> <span id="psubject"></span></p>
+<p><b>Portion:</b></p>
+<div id="pportion"></div>
+
+<p><b>Board Exam:</b> <span id="pboard"></span></p>
+
+<button class="close" onclick="closePopup()">Close</button>
+
+</div>
+
+</div>
+
+<footer>
+
+Developed by <b>CodeLeaf</b><br>
+
+Instagram :
+<a href="https://instagram.com/codeleaf.tech" target="_blank">
+@codeleaf.tech
+</a>
+
+&nbsp;|&nbsp;
+
+Website :
+<a href="https://www.codeleaf.co.in" target="_blank">
+www.codeleaf.co.in
+</a>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
