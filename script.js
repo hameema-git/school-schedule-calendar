@@ -640,6 +640,184 @@ Ch 4 – Patience Makes You Strong`
 
 };
 
+const examPortionsStd7 = {
+
+"2026-03-06":{
+subject:"Social Science",
+portion:`Geography
+Chapter 4 – Air
+Chapter 5 – Water
+Chapter 6 – Human Environment Interactions
+Chapter 7 – Life in the Deserts
+
+History
+Chapter 2 – Kings and Kingdoms
+Chapter 4 – The Mughals (16th–17th Century)
+Chapter 8 – Eighteenth Century: Political Formations
+
+Civics
+Chapter 3 – How the State Government Works
+Chapter 5 – Women Change the World
+Chapter 6 – Understanding Media`
+},
+
+"2026-03-10":{
+subject:"Malayalam",
+portion:`Reading
+Unseen Passage
+
+Writing
+Essay Writing
+Letter Writing
+Pathravaartha
+
+Grammar
+Angavaakiyam
+Angivaakyam
+Prayogam Mattuka
+Tettuthiruthuka
+Namam – Namavibhagangal
+
+Literature
+1. Kavya Narthaki
+2. Vaakku
+3. Padakalathilekku
+4. Kaalviralil Viriyum Kavitha
+5. Meenolam
+6. Muthassikathayiloode
+
+Poem
+Muthassikathayiloode – First 10 lines
+
+Refer Textbook & Notebook`
+},
+
+"2026-03-13":{
+subject:"Hindi",
+portion:`Section A – Reading Skill
+अपठित गद्यांश
+
+Section B – व्याकरण
+(All grammar from the textbook – chapter based)
+
+Section C – पाठ्यपुस्तक
+1. लहरों का गीत
+2. रडार
+3. किर कर्म
+4. सूरज चर्खे आधी रात
+5. सेहत का गीत
+6. नीति नवनीत
+7. बरसात की आती हवा (Term 1)
+
+Section D – Writing Skills
+1. अनुच्छेद लेखन
+2. सूचना लेखन
+3. अनौपचारिक पत्र
+4. विज्ञापन लेखन
+5. संवाद लेखन
+
+Refer textbook and notes`
+},
+
+"2026-03-17":{
+subject:"Science",
+portion:`Physics
+Chapter 9 – Motion and Time
+Chapter 10 – Electric Current and Its Effects
+Chapter 11 – Light
+
+Chemistry
+Chapter 4 – Acids, Bases and Salts
+Chapter 5 – Physical and Chemical Changes
+Chapter 13 – Wastewater Story
+
+Biology
+Chapter 6 – Respiration in Organisms
+Chapter 7 – Transportation in Animals and Plants
+Chapter 8 – Reproduction in Plants`
+},
+
+"2026-03-19":{
+subject:"English",
+portion:`Section A – Reading Comprehension
+
+Section B – Writing Skills
+1. Letter Writing (Formal)
+2. Story Writing
+3. Poster
+(Bring colour pencils / crayons for Poster)
+
+Section C – Grammar
+1. The Sentence
+2. Tenses
+3. Verbs – Modals
+4. Verbs – Nonfinite Forms
+5. Verbs – Active and Passive Voice
+6. Adverbs
+7. Prepositions
+8. Conjunctions
+9. Direct and Indirect Speech
+10. Phrases
+11. Clauses
+12. Sentences – Simple, Compound and Complex
+13. Transformation of Sentences
+
+Section D – Literature
+1. Little Brother
+2. About Grandparents
+3. The Children's Hour
+4. How to Maintain Relationships
+5. Fun They Had
+6. The Cyber River
+
+Refer textbook and notebook thoroughly`
+},
+
+"2026-03-23":{
+subject:"Mathematics",
+portion:`Lesson 5 – Lines and Angles
+Lesson 6 – The Triangle and Its Properties
+Lesson 7 – Comparing Quantities
+Lesson 8 – Rational Numbers
+Lesson 9 – Perimeter and Area
+Lesson 10 – Algebraic Expressions
+Lesson 11 – Exponents and Powers
+Lesson 12 – Symmetry (Refer worksheet and textbook exercise)
+Lesson 13 – Visualising Solid Shapes (Refer worksheet and textbook exercise)`
+},
+
+"2026-03-24":{
+subject:"Computer",
+portion:`Chapter – Internet (From Textbook and Worksheet)
+
+Python
+Conditional Statements and Loops
+(From Worksheet)`
+},
+
+"2026-03-26":{
+subject:"GK / Value Education",
+portion:`Value Education
+Joy of Team Work
+Acceptance Is the Key
+
+GK
+Chapter 31 – Great Speeches
+Chapter 36 – Famous Autobiographies
+Chapter 39 – Paris Olympics 2024
+Chapter 40 – Paris 2024 Paralympics
+Chapter 42 – Indian Sports
+Chapter 43 – Percussion Instruments
+Chapter 45 – The Sciences
+Chapter 46 – Space Travel
+Chapter 51 – World of Records
+Chapter 57 – New Government Programmes and Policies
+
+IQ Challenges 3, 4 and Quiz 2`
+}
+
+};
+
 const examPortionsStd8 = {
 
 "2026-03-06":{
@@ -1007,6 +1185,11 @@ else if(cls==="std6" && examPortionsStd6[date]){
 
 subject = examPortionsStd6[date].subject;
 portion = examPortionsStd6[date].portion;
+}
+
+else if(cls==="std7" && examPortionsStd7[date]){
+subject = examPortionsStd7[date].subject;
+portion = examPortionsStd7[date].portion;
 }
 else if(cls==="std8" && examPortionsStd8[date]){
 
